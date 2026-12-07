@@ -1,0 +1,144 @@
+{
+  "title": "The Idea Thief",
+  "hook": "POV: Your boss keeps interrupting you, then takes credit for your idea",
+  "style": {
+    "font": "DejaVu Sans Bold",
+    "caption_highlight": "#e0405a",
+    "fps": 30,
+    "size": [
+      720,
+      1280
+    ]
+  },
+  "characters": {
+    "SAM": {
+      "role": "worker",
+      "hair": "brown swoop",
+      "outfit": "blue shirt, blue tie",
+      "voice": "male_young"
+    },
+    "BOSS": {
+      "role": "boss",
+      "hair": "short dark grey",
+      "outfit": "brown suit",
+      "voice": "male_mature"
+    },
+    "DIRECTOR": {
+      "role": "director",
+      "hair": "silver bun",
+      "outfit": "navy suit, red scarf",
+      "voice": "female_mature"
+    }
+  },
+  "locations": {
+    "office": "corner office, flag, skyline, wood desk",
+    "boardroom": "long table, big screen, city view"
+  },
+  "lines": [
+    {
+      "speaker": "SAM",
+      "location": "office",
+      "shot": "wide",
+      "expression": "hopeful",
+      "text": "Hey, got a sec? I finished the cost plan. It cuts our spending by forty percent."
+    },
+    {
+      "speaker": "BOSS",
+      "location": "office",
+      "shot": "single",
+      "expression": "bored, waving hand",
+      "text": "Not now. The printer's jammed again. Go fix it."
+    },
+    {
+      "speaker": "SAM",
+      "location": "office",
+      "shot": "single",
+      "expression": "pleading",
+      "text": "It'll take two minutes, I promise. Just look at page one."
+    },
+    {
+      "speaker": "BOSS",
+      "location": "office",
+      "shot": "single",
+      "expression": "smug",
+      "text": "Come on, how hard can a spreadsheet be? Type it up. I'll do the thinking."
+    },
+    {
+      "speaker": "SAM",
+      "location": "office",
+      "shot": "reaction",
+      "expression": "arms crossed, tired",
+      "text": "I've been working on this for three months."
+    },
+    {
+      "speaker": "BOSS",
+      "location": "office",
+      "shot": "single",
+      "expression": "annoyed",
+      "text": "Fine. Email me the file. All of it. Now."
+    },
+    {
+      "speaker": "SAM",
+      "location": "office",
+      "shot": "single",
+      "expression": "defeated",
+      "text": "Okay. It's in your inbox."
+    },
+    {
+      "speaker": "BOSS",
+      "location": "boardroom",
+      "shot": "wide",
+      "expression": "proud, grinning",
+      "text": "So that's how I cut our costs by forty percent. My idea."
+    },
+    {
+      "speaker": "DIRECTOR",
+      "location": "boardroom",
+      "shot": "single",
+      "expression": "eyebrow raised",
+      "text": "Great. Walk me through slide seven."
+    },
+    {
+      "speaker": "BOSS",
+      "location": "boardroom",
+      "shot": "single",
+      "expression": "sweating, panicking",
+      "text": "Slide seven. Right. That's, uh, more of a big-picture thing."
+    },
+    {
+      "speaker": "DIRECTOR",
+      "location": "boardroom",
+      "shot": "single",
+      "expression": "calm, cold",
+      "text": "The file says Sam made it. Three months ago."
+    },
+    {
+      "speaker": "SAM",
+      "location": "boardroom",
+      "shot": "reaction",
+      "expression": "quietly confident",
+      "text": "I tried to show you. Twice."
+    },
+    {
+      "speaker": "DIRECTOR",
+      "location": "boardroom",
+      "shot": "single",
+      "expression": "firm",
+      "text": "Sam, you're running this team now. And you, clear out your desk."
+    },
+    {
+      "speaker": "BOSS",
+      "location": "boardroom",
+      "shot": "single",
+      "expression": "shocked",
+      "text": "What? That's not fair!"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "location": "boardroom",
+      "shot": "single",
+      "expression": "unmoved",
+      "text": "You put your name on his work. Security will walk you out."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "hook": "Your boss fires the employee keeping the company running",
+  "style": { "font": "Impact-condensed", "caption_highlight": "#e0405a", "fps": 30, "size": [720, 1280] },
+  "characters": {
+    "EMP":   { "hair": "brown swoop", "outfit": "blue shirt, blue tie", "voice": "male_young" },
+    "BOSS":  { "hair": "short dark grey", "outfit": "brown suit, tan shirt", "voice": "male_mature" },
+    "SARAH": { "hair": "auburn side bun", "outfit": "teal shirt, orange tie", "voice": "female_young" }
+  },
+  "locations": { "office": "corner office, US flag, NYC skyline, wood desk", "server_room": "server racks, blue tile floor" },
+  "lines": [
+    { "speaker": "BOSS", "location": "office", "shot": "single",  "expression": "smug, eyebrow raised", "text": "You are the highest paid employee who does nothing." },
+    { "speaker": "EMP",  "location": "office", "shot": "reaction","expression": "arms crossed, unimpressed", "text": "Wait, what?" },
+    { "speaker": "SARAH","location": "server_room", "shot": "single", "expression": "worried", "text": "The production servers are down." }
+  ]
+}
